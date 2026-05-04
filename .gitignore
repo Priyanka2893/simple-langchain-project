@@ -1,0 +1,30 @@
+# --- AI & API Secrets (CRITICAL) ---
+.env
+.env.local
+.env.*
+secrets.json
+
+# --- Python & UV specific ---
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+
+# --- Environment & Dependencies ---
+# We keep pyproject.toml and uv.lock, but ignore the actual installed libs
+env/
+venv/
+ENV/
+
+# --- macOS System Files ---
+.DS_Store
+Thumbs.db
+
+# --- IDE Settings ---
+.vscode/
+.idea/
+
+# --- LangChain / Agent Logs ---
+*.log
+.langchain/
