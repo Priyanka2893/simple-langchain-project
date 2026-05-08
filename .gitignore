@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python_env/
+pip-wheel-metadata/
+
+# Package build / distribution
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# Logs and coverage
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+.coverage
+.coverage.*
+coverage.*
+htmlcov/
+.pytest_cache/
+.nox/
+.mypy_cache/
+.dmypy.json
+
+# Environment variables
+.env
+.env.*
+.venvrc
+
+# IDE / editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# PyCharm
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Optional local files
+local_settings.py
